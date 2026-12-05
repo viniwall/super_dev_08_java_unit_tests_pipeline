@@ -17,10 +17,6 @@ jobs:
           distribution: "temurin"
           java-version: "26"
       - name: Compilar o projeto
-        working-directory: ./ecommerce-testes
+        working-directory: ./eccomerce-testes
         run: mvn -B compile
 
-
-# git add
-# git commit -m "fix: adicionando o workflow de compilação do projeto"
-# git push origin fix/workflows
