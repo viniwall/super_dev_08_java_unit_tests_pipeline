@@ -25,6 +25,6 @@ public class CalculadoraPedido {
         double subtotal = calcularSubtotal(precoUnitario, quantidade);
         double desconto = calcularDesconto(precoUnitario, percentualAplicado);
         double valorFinal = subtotal - desconto;
-        return Math.rounc(valorFinal * 100) / 100.0;
+        return Math.round(valorFinal * 100) / 100.0;
     }
 }
