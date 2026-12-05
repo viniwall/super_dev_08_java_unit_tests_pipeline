@@ -24,7 +24,28 @@ public class CalculadoraPedidoTest {
     @Test
     void deveCalcularSubtotalPrecoDozeCinquentaQuantidadeTres() {
         CalculadoraPedido calculadora = new CalculadoraPedido();
-        double subtotal = calculadora.calculadoraSubtotal(12.50, 3);
-        assertEquals(37.50, subtotal, 0.001)
+        double subtotal = calculadora.calcularSubtotal(12.50, 3);
+        assertEquals(37.50, subtotal, 0.001);
+    }
+
+    @Test
+    void deveCalcularDescontoDeDezPorCentoDeCemReais() {
+        CalculadoraPedido calculadora = new CalculadoraPedido();
+        double desconto = calculadora.calcularDesconto(100, 10);
+        assertEquals(10, desconto, 0.001);
+    }
+
+    @Test
+    void deveCalcularDescontoVazioDeDuzentosReais(){
+        CalculadoraPedido calculadora = new CalculadoraPedido();
+        double desconto = calculadora.calcularDesconto(200, 0);
+        assertEquals(0, desconto, 0.001);
+    }
+
+    @Test
+    void deveCalcularDescontoDeCinquentaPorCentoDeQuarentaECinco(){
+        CalculadoraPedido calculadora = new CalculadoraPedido();
+        double desconto = calculadora.calcularDesconto(45, 50);
+        assertEquals(22.50, desconto, 0.001);
     }
 }
