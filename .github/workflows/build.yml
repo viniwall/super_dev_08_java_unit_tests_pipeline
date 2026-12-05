@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Clonar o projeto
-        uses: actions/checkout@7
+        uses: actions/checkout@v7
       - name: Instalar java
         uses: actions/setup-java@v6
         with:
